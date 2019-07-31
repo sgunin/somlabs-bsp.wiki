@@ -16,7 +16,7 @@ Install the `repo` utility:
 ```
 $: apt install repo
 ```
-Download the BSP source (for example, 'thud' revision):
+Download the BSP source (for example, `thud` revision):
 
 ```
 $: mkdir somlabs
@@ -24,7 +24,7 @@ $: cd somlabs
 $: repo init -u https://github.com/sgunin/somlabs-bsp.git -b thud
 $: repo sync
 ```
-The 'thud' repos is Yocto 2.6.1. Developer manual is available by reference [https://www.yoctoproject.org/docs/?section=developer-manuals](https://www.yoctoproject.org/docs/?section=developer-manuals)
+The `thud` repos is Yocto 2.6.1. Developer manual is available by reference [https://www.yoctoproject.org/docs/?section=developer-manuals](https://www.yoctoproject.org/docs/?section=developer-manuals)
 
 At the end of the commands you have every metadata you need to start work with.
 
@@ -37,7 +37,7 @@ Build standart SomLabs console image
 ```
 $: bitbake console-image
 ```
-You can also build extended images (from 'meta-somlabs-extra' layer):
+You can also build extended images (from `meta-somlabs-extra` layer):
 ```
 $: bitbake console-extraimage
 $: bitbake console-extraimage-debug
@@ -48,7 +48,7 @@ $: ls -la ../tmp/deploy/images/visionsom6ull/
 ```
 The directory contains the following files:
 
-console-image-visionsom6ull.wic.gz - symbol link to GZipped SD card image
+> console-image-visionsom6ull.wic.gz - symbol link to GZipped SD card image
 
 somlabs-visionsom-6ul*.dtb - symbol links device tree binary compiled files
 
