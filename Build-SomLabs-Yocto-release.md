@@ -24,7 +24,7 @@ $: cd somlabs
 $: repo init -u https://github.com/sgunin/somlabs-bsp.git -b thud
 $: repo sync
 ```
-The 'thud' repos is Yocto 2.6.1. https://www.yoctoproject.org/docs/?section=developer-manuals
+The 'thud' repos is Yocto 2.6.1. Developer manual is available by reference [https://www.yoctoproject.org/docs/?section=developer-manuals](https://www.yoctoproject.org/docs/?section=developer-manuals)
 
 At the end of the commands you have every metadata you need to start work with.
 
@@ -37,7 +37,7 @@ Build standart SomLabs console image
 ```
 $: bitbake console-image
 ```
-You can also build extended images (from meta-somlabs-extra):
+You can also build extended images (from 'meta-somlabs-extra' layer):
 ```
 $: bitbake console-extraimage
 $: bitbake console-extraimage-debug
