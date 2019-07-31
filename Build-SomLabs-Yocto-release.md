@@ -48,20 +48,20 @@ $: ls -la ../tmp/deploy/images/visionsom6ull/
 ```
 The directory contains the following files:
 
-> console-image-visionsom6ull.wic.gz - symbol link to GZipped SD card image
+_console-image-visionsom6ull.wic.gz_ - symbol link to GZipped SD card image
 
-somlabs-visionsom-6ul*.dtb - symbol links device tree binary compiled files
+_somlabs-visionsom-6ul*.dtb_ - symbol links device tree binary compiled files
 
-u-boot*.imx* - symbol links to UBoot binary files
+_u-boot*.imx*_ - symbol links to UBoot binary files
 
-zImage - symbol link to kernel image
+_zImage_ - symbol link to kernel image
 
 The file name includes the build date and time.
-For example, the full name of the file to write to the SD card will be console-image-visionsom6ull-20181220081500.rootfs.wic.gz.
+For example, the full name of the file to write to the SD card will be `console-image-visionsom6ull-20181220081500.rootfs.wic.gz`.
 
 To write to the SD card, you need to run the following command
 ```
 $: cd ../tmp/deploy/images/visionsom6ull/
 $: zcat console-image-visionsom6ull-20181220081500.rootfs.wic.gz | sudo dd of=/dev/sdb bs=1M iflag=fullblock oflag=direct conv=fsync
 ```
-where /dev/sdb is the name of the SDCard device in the system (can be obtained using the command lsblk).
+where `/dev/sdb` is the name of the SDCard device in the system (can be obtained using the command lsblk).
