@@ -1,8 +1,7 @@
 Yocto Project based BSP for SoMLabs boards: [http://wiki.somlabs.com/index.php?title=VisionSOM-6ULL](http://wiki.somlabs.com/index.php?title=VisionSOM-6ULL)
 
 SoMLabs BSP is based on FSL Community BSP. See also:
-[https://github.com/Freescale/fsl-community-bsp-platform](https://github.com/Freescale/fsl-community-bsp-platform)
-[http://freescale.github.io](http://freescale.github.io)
+[https://github.com/Freescale/fsl-community-bsp-platform](https://github.com/Freescale/fsl-community-bsp-platform) and [http://freescale.github.io](http://freescale.github.io)
 
 This manual describes how to deploy the image build environment under Ubuntu 16.04.5.
 
