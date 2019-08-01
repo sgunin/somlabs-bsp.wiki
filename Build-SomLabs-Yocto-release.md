@@ -7,7 +7,7 @@ This manual describes how to deploy the image build environment under Ubuntu 16.
 
 Install necessary packages:
 ```
-$ sudo apt install build-essential git-core libncurses5-dev flex bison texinfo zip unzip zlib1g-dev gettext u-boot-tools g++ xz-utils mtd-utils gawk diffstat gcc-multilib lzop bc chrpath
+$ sudo apt install build-essential git-core libncurses5-dev flex bison texinfo zip unzip zlib1g-dev gettext u-boot-tools g++ xz-utils mtd-utils gawk diffstat gcc-multilib lzop bc chrpath socat libsdl1.2-dev
 ```
 To get the BSP you need to have `repo` installed and use it as:
 
