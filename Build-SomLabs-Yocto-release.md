@@ -16,6 +16,12 @@ Install the `repo` utility:
 ```
 $ apt install repo
 ```
+Setup GIT global configs
+```
+$ git config --global user.email "user@mail"
+$ git config --global user.name "User Name"
+$ git config --global credential.helper cache
+```
 Download the BSP source (for example, `thud` revision):
 
 ```
